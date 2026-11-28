@@ -1,8 +1,8 @@
 {
-  "spot": 3654.59,
-  "changePct": 0.01,
+  "spot": 3654.58,
+  "changePct": 0.0,
   "marketOpen": true,
-  "updated": "2026-11-28T13:36:10Z",
+  "updated": "2026-11-28T21:17:55Z",
   "source": "XAU/USD",
   "contract": "Gold spot",
   "candles": [
