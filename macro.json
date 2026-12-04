@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-04T07:23:06Z",
+  "updated": "2026-12-04T16:10:05Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": 0.1323,
-    "y10": 5.076,
-    "y10_delta_bps": -0.0001,
+    "dxy_change_pct": -0.2275,
+    "y10": 5.002,
+    "y10_delta_bps": -7.4,
     "y2": 4.86,
     "y2_delta_bps": null,
     "real": 2.91,
     "real_delta_bps": 3.0,
     "breakeven": 2.16,
     "be_delta_bps": -2.0,
-    "tip_ief_change_pct": -0.1317,
-    "proxy_change": -0.3438
+    "tip_ief_change_pct": -0.2543,
+    "proxy_change": -2.5486
   },
   "verdict": {
-    "dxyPressure": "Neutral",
+    "dxyPressure": "Bullish",
     "y2Pressure": "N/A",
-    "rateComplexPressure": "Neutral",
+    "rateComplexPressure": "Bullish",
     "nominalRegime": "> 4.60",
     "nearestNominalLevel": 4.6,
-    "distanceToNominalBps": 47.6,
+    "distanceToNominalBps": 40.2,
     "realRead": "Gold Headwind",
     "breakevenRead": "Inflation Down",
     "realProxyDirection": 1,
     "realProxyText": "REAL UP",
     "realProxyConfirmation": "REAL DIVERGES",
-    "inflationProxyRead": "Neutral",
-    "inflationState": "BE DOWN / PROXY FLAT",
+    "inflationProxyRead": "Inflation Down",
+    "inflationState": "INFL DOWN CONFIRMED",
     "r13": "REAL-LED",
-    "score": 0,
-    "bias": "Mixed",
-    "tone": "flat"
+    "score": 6,
+    "bias": "Strong Bullish Gold",
+    "tone": "bull"
   },
   "spark": {
     "dxy": [
@@ -56,10 +56,9 @@
       104.72,
       104.84,
       105.04,
-      105.179
+      104.801
     ],
     "y10": [
-      4.952,
       4.894,
       4.837,
       4.859,
@@ -80,7 +79,8 @@
       4.923,
       5.054,
       5.076,
-      5.076
+      5.076,
+      5.002
     ],
     "wti": [
       88.12,
@@ -104,7 +104,7 @@
       86.41,
       86.99,
       84.36,
-      84.07
+      82.21
     ],
     "y2": [
       4.79,
