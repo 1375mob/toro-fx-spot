@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-05T04:19:21Z",
+  "updated": "2026-12-05T13:33:54Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": -0.1333,
+    "dxy_change_pct": -0.0904,
     "y10": 5.022,
     "y10_delta_bps": -5.4,
     "y2": 4.86,
@@ -12,7 +12,7 @@
     "breakeven": 2.13,
     "be_delta_bps": -3.0,
     "tip_ief_change_pct": -0.2424,
-    "proxy_change": -1.5292
+    "proxy_change": -1.4343
   },
   "verdict": {
     "dxyPressure": "Neutral",
@@ -35,7 +35,6 @@
   },
   "spark": {
     "dxy": [
-      101.51,
       101.55,
       102.3,
       101.65,
@@ -83,7 +82,6 @@
       5.022
     ],
     "wti": [
-      88.12,
       90.52,
       90.83,
       86.85,
@@ -104,7 +102,7 @@
       86.41,
       86.99,
       84.36,
-      83.07
+      83.15
     ],
     "y2": [
       4.81,
