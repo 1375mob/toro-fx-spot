@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-11T00:51:06Z",
+  "updated": "2026-12-11T15:56:50Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": 1.0005,
-    "y10": 4.929,
-    "y10_delta_bps": -0.8,
+    "dxy_change_pct": -0.2252,
+    "y10": 4.863,
+    "y10_delta_bps": -6.6,
     "y2": 4.78,
     "y2_delta_bps": null,
     "real": 2.81,
     "real_delta_bps": -7.0,
     "breakeven": 2.11,
     "be_delta_bps": -2.0,
-    "tip_ief_change_pct": -0.0842,
-    "proxy_change": -1.3169
+    "tip_ief_change_pct": -0.2189,
+    "proxy_change": -6.3362
   },
   "verdict": {
-    "dxyPressure": "Bearish",
+    "dxyPressure": "Bullish",
     "y2Pressure": "N/A",
-    "rateComplexPressure": "Neutral",
+    "rateComplexPressure": "Bullish",
     "nominalRegime": "> 4.60",
     "nearestNominalLevel": 4.6,
-    "distanceToNominalBps": 32.9,
+    "distanceToNominalBps": 26.3,
     "realRead": "Gold Tailwind",
     "breakevenRead": "Inflation Down",
     "realProxyDirection": 1,
@@ -29,13 +29,12 @@
     "inflationProxyRead": "Inflation Down",
     "inflationState": "INFL DOWN CONFIRMED",
     "r13": "REAL-LED",
-    "score": -3,
-    "bias": "Moderate Bearish Gold",
-    "tone": "bear"
+    "score": 6,
+    "bias": "Strong Bullish Gold",
+    "tone": "bull"
   },
   "spark": {
     "dxy": [
-      102.23,
       102.91,
       103.17,
       103.41,
@@ -56,10 +55,10 @@
       104.64,
       104.74,
       104.65,
-      105.697
+      105.67,
+      105.432
     ],
     "y10": [
-      4.983,
       4.998,
       5.103,
       5.154,
@@ -80,10 +79,10 @@
       5.004,
       5.004,
       4.937,
-      4.929
+      4.929,
+      4.863
     ],
     "wti": [
-      86.04,
       86.53,
       88.74,
       88.56,
@@ -104,7 +103,8 @@
       81.59,
       82.29,
       82.01,
-      80.93
+      81.91,
+      76.72
     ],
     "y2": [
       4.7,
