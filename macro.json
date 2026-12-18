@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-18T20:53:24Z",
+  "updated": "2026-12-18T23:59:59Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": 0.2829,
+    "dxy_change_pct": 0.3687,
     "y10": 4.979,
     "y10_delta_bps": 0.8,
-    "y2": 4.71,
+    "y2": 4.81,
     "y2_delta_bps": null,
-    "real": 2.81,
-    "real_delta_bps": 4.0,
-    "breakeven": 2.09,
-    "be_delta_bps": 2.0,
-    "tip_ief_change_pct": -0.0367,
-    "proxy_change": -0.6993
+    "real": 2.86,
+    "real_delta_bps": 5.0,
+    "breakeven": 2.13,
+    "be_delta_bps": 4.0,
+    "tip_ief_change_pct": -0.0649,
+    "proxy_change": -0.5644
   },
   "verdict": {
     "dxyPressure": "Bearish",
@@ -56,7 +56,7 @@
       105.72,
       106.62,
       106.05,
-      106.35
+      106.441
     ],
     "y10": [
       5.066,
@@ -104,10 +104,9 @@
       76.08,
       78.34,
       81.51,
-      80.94
+      81.05
     ],
     "y2": [
-      4.61,
       4.58,
       4.46,
       4.51,
@@ -136,10 +135,10 @@
       4.74,
       4.72,
       4.67,
-      4.71
+      4.71,
+      4.81
     ],
     "real": [
-      2.65,
       2.64,
       2.6,
       2.63,
@@ -168,10 +167,10 @@
       2.79,
       2.78,
       2.77,
-      2.81
+      2.81,
+      2.86
     ],
     "breakeven": [
-      2.26,
       2.24,
       2.23,
       2.22,
@@ -200,7 +199,8 @@
       2.08,
       2.07,
       2.09,
-      2.13
+      2.13,
+      2.14
     ]
   },
   "provenance": {
@@ -218,20 +218,20 @@
       "source": "FRED DGS2 level + 2YY=F delta",
       "live": true,
       "showValue": true,
-      "levelAsOf": "2026-12-16",
+      "levelAsOf": "2026-12-17",
       "note": "level is EOD cash, change is the yield future"
     },
     "real": {
       "source": "FRED DFII10",
       "live": false,
       "showValue": true,
-      "asOf": "2026-12-16"
+      "asOf": "2026-12-17"
     },
     "breakeven": {
       "source": "FRED T10YIE",
       "live": false,
       "showValue": true,
-      "asOf": "2026-12-16"
+      "asOf": "2026-12-17"
     },
     "realProxy": {
       "source": "Yahoo TIP/IEF",
@@ -246,8 +246,8 @@
     }
   },
   "window": {
-    "asOf": "2026-12-16",
-    "prior": "2026-12-15",
+    "asOf": "2026-12-17",
+    "prior": "2026-12-16",
     "decompositionDriftBps": 0.0
   }
 }
