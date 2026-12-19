@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:23:01Z",
+  "updated": "2026-12-19T10:13:02Z",
   "eventDay": false,
   "readings": {
     "dxy_change_pct": 0.3687,
@@ -12,7 +12,7 @@
     "breakeven": 2.13,
     "be_delta_bps": 4.0,
     "tip_ief_change_pct": -0.0649,
-    "proxy_change": -0.5644
+    "proxy_change": -1.006
   },
   "verdict": {
     "dxyPressure": "Bearish",
@@ -26,8 +26,8 @@
     "realProxyDirection": 1,
     "realProxyText": "REAL UP",
     "realProxyConfirmation": "REAL CONFIRMS",
-    "inflationProxyRead": "Neutral",
-    "inflationState": "BE UP / PROXY FLAT",
+    "inflationProxyRead": "Inflation Down",
+    "inflationState": "DIVERGENCE",
     "r13": "REAL-LED",
     "score": -3,
     "bias": "Moderate Bearish Gold",
@@ -35,7 +35,6 @@
   },
   "spark": {
     "dxy": [
-      103.86,
       103.9,
       103.81,
       104.32,
@@ -56,7 +55,7 @@
       105.72,
       106.62,
       106.05,
-      106.441
+      106.29
     ],
     "y10": [
       5.066,
@@ -83,7 +82,6 @@
       4.979
     ],
     "wti": [
-      83.26,
       83.21,
       83.98,
       80.17,
@@ -104,7 +102,7 @@
       76.08,
       78.34,
       81.51,
-      81.05
+      81.25
     ],
     "y2": [
       4.58,
