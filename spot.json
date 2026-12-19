@@ -1,8 +1,8 @@
 {
-  "spot": 3653.98,
+  "spot": 3654.03,
   "changePct": -0.03,
   "marketOpen": true,
-  "updated": "2026-12-18T22:10:52Z",
+  "updated": "2026-12-19T01:16:53Z",
   "source": "XAU/USD",
   "contract": "Gold spot",
   "candles": [
@@ -1676,8 +1676,8 @@
       "time": 1797631200,
       "open": 3655.71,
       "high": 3655.91,
-      "low": 3653.94,
-      "close": 3653.98
+      "low": 3653.8,
+      "close": 3654.07
     }
   ],
   "drivers": [
