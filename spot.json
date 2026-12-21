@@ -1,39 +1,11 @@
 {
-  "spot": 3654.04,
-  "changePct": 0.0,
+  "spot": 3686.24,
+  "changePct": 0.88,
   "marketOpen": true,
-  "updated": "2026-12-20T21:21:19Z",
+  "updated": "2026-12-21T00:31:50Z",
   "source": "XAU/USD",
   "contract": "Gold spot",
   "candles": [
-    {
-      "time": 1797202800,
-      "open": 3730.8,
-      "high": 3738.77,
-      "low": 3728.14,
-      "close": 3737.32
-    },
-    {
-      "time": 1797204600,
-      "open": 3733.91,
-      "high": 3740.83,
-      "low": 3733.15,
-      "close": 3737.83
-    },
-    {
-      "time": 1797206400,
-      "open": 3738.13,
-      "high": 3749.85,
-      "low": 3734.41,
-      "close": 3739.2
-    },
-    {
-      "time": 1797208200,
-      "open": 3739.7,
-      "high": 3746.67,
-      "low": 3733.43,
-      "close": 3735.36
-    },
     {
       "time": 1797210000,
       "open": 3737.63,
@@ -1678,6 +1650,34 @@
       "high": 3655.91,
       "low": 3653.8,
       "close": 3654.07
+    },
+    {
+      "time": 1797807600,
+      "open": 3657.48,
+      "high": 3669.72,
+      "low": 3657.46,
+      "close": 3667.62
+    },
+    {
+      "time": 1797809400,
+      "open": 3667.46,
+      "high": 3675.95,
+      "low": 3667.0,
+      "close": 3672.89
+    },
+    {
+      "time": 1797811200,
+      "open": 3672.53,
+      "high": 3686.09,
+      "low": 3667.84,
+      "close": 3685.92
+    },
+    {
+      "time": 1797813000,
+      "open": 3685.62,
+      "high": 3686.54,
+      "low": 3684.67,
+      "close": 3686.24
     }
   ],
   "drivers": [
@@ -1685,9 +1685,9 @@
       "key": "rates",
       "label": "Rates",
       "symbol": "IEF",
-      "value": 92.03,
-      "changePct": -0.33,
-      "dir": "down",
+      "value": 90.95,
+      "changePct": 0.24,
+      "dir": "up",
       "proxy": "IEF inv",
       "showValue": false
     },
@@ -1695,8 +1695,8 @@
       "key": "dollar",
       "label": "Dollar",
       "symbol": "UUP",
-      "value": 30.3,
-      "changePct": 0.43,
+      "value": 30.49,
+      "changePct": 0.49,
       "dir": "up",
       "proxy": "UUP",
       "showValue": false
@@ -1705,12 +1705,12 @@
       "key": "oil",
       "label": "Oil",
       "symbol": "USO",
-      "value": 129.58,
-      "changePct": 0.55,
+      "value": 136.62,
+      "changePct": 0.44,
       "dir": "up",
       "proxy": "USO",
       "showValue": false
     }
   ],
-  "driversUpdated": "2026-12-14T21:31:22Z"
+  "driversUpdated": "2026-12-21T00:31:50Z"
 }
