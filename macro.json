@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-21T09:38:58Z",
+  "updated": "2026-12-21T19:25:33Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": -0.0226,
-    "y10": 4.979,
-    "y10_delta_bps": 0.8,
+    "dxy_change_pct": -0.127,
+    "y10": 5.011,
+    "y10_delta_bps": 3.2,
     "y2": 4.81,
     "y2_delta_bps": null,
     "real": 2.86,
     "real_delta_bps": 5.0,
     "breakeven": 2.13,
     "be_delta_bps": 4.0,
-    "tip_ief_change_pct": -0.0649,
-    "proxy_change": -0.8246
+    "tip_ief_change_pct": 0.116,
+    "proxy_change": 0.3569
   },
   "verdict": {
     "dxyPressure": "Neutral",
@@ -20,12 +20,12 @@
     "rateComplexPressure": "Neutral",
     "nominalRegime": "> 4.60",
     "nearestNominalLevel": 4.6,
-    "distanceToNominalBps": 37.9,
+    "distanceToNominalBps": 41.1,
     "realRead": "Gold Headwind",
     "breakevenRead": "Inflation Up",
-    "realProxyDirection": 1,
-    "realProxyText": "REAL UP",
-    "realProxyConfirmation": "REAL CONFIRMS",
+    "realProxyDirection": -1,
+    "realProxyText": "REAL DOWN",
+    "realProxyConfirmation": "REAL DIVERGES",
     "inflationProxyRead": "Neutral",
     "inflationState": "BE UP / PROXY FLAT",
     "r13": "REAL-LED",
@@ -54,12 +54,9 @@
       106.62,
       106.05,
       106.29,
-      106.266
+      106.155
     ],
     "y10": [
-      5.066,
-      5.052,
-      4.912,
       4.918,
       4.904,
       4.848,
@@ -78,7 +75,8 @@
       4.839,
       4.895,
       4.971,
-      4.979
+      4.979,
+      5.011
     ],
     "wti": [
       80.17,
@@ -100,7 +98,7 @@
       78.34,
       81.51,
       81.25,
-      80.58
+      81.54
     ],
     "y2": [
       4.58,
