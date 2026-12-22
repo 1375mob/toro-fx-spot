@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T01:40:56Z",
+  "updated": "2026-12-22T07:56:26Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": -0.0536,
+    "dxy_change_pct": 0.1451,
     "y10": 5.01,
     "y10_delta_bps": 3.1,
     "y2": 4.81,
@@ -11,8 +11,8 @@
     "real_delta_bps": -2.0,
     "breakeven": 2.14,
     "be_delta_bps": 1.0,
-    "tip_ief_change_pct": 0.0443,
-    "proxy_change": 0.3569
+    "tip_ief_change_pct": 0.1092,
+    "proxy_change": -0.1709
   },
   "verdict": {
     "dxyPressure": "Neutral",
@@ -54,7 +54,8 @@
       106.62,
       106.05,
       106.29,
-      106.233
+      106.16,
+      106.314
     ],
     "y10": [
       4.918,
@@ -98,7 +99,8 @@
       78.34,
       81.51,
       81.25,
-      81.54
+      81.94,
+      81.8
     ],
     "y2": [
       4.46,
