@@ -1,74 +1,11 @@
 {
-  "spot": 3617.97,
-  "changePct": -0.06,
+  "spot": 3623.03,
+  "changePct": 0.08,
   "marketOpen": true,
-  "updated": "2026-12-21T22:39:56Z",
+  "updated": "2026-12-22T03:30:29Z",
   "source": "XAU/USD",
   "contract": "Gold spot",
   "candles": [
-    {
-      "time": 1797289200,
-      "open": 3667.3,
-      "high": 3667.3,
-      "low": 3658.8,
-      "close": 3659.49
-    },
-    {
-      "time": 1797291000,
-      "open": 3659.29,
-      "high": 3665.69,
-      "low": 3654.97,
-      "close": 3663.28
-    },
-    {
-      "time": 1797292800,
-      "open": 3663.65,
-      "high": 3681.32,
-      "low": 3657.78,
-      "close": 3680.24
-    },
-    {
-      "time": 1797294600,
-      "open": 3677.64,
-      "high": 3684.06,
-      "low": 3674.17,
-      "close": 3680.15
-    },
-    {
-      "time": 1797296400,
-      "open": 3680.36,
-      "high": 3680.98,
-      "low": 3668.65,
-      "close": 3672.53
-    },
-    {
-      "time": 1797298200,
-      "open": 3671.74,
-      "high": 3677.96,
-      "low": 3669.86,
-      "close": 3670.81
-    },
-    {
-      "time": 1797300000,
-      "open": 3671.04,
-      "high": 3686.36,
-      "low": 3671.04,
-      "close": 3684.19
-    },
-    {
-      "time": 1797301800,
-      "open": 3684.41,
-      "high": 3694.81,
-      "low": 3682.7,
-      "close": 3687.82
-    },
-    {
-      "time": 1797303600,
-      "open": 3688.42,
-      "high": 3700.98,
-      "low": 3683.09,
-      "close": 3695.73
-    },
     {
       "time": 1797305400,
       "open": 3695.61,
@@ -1675,9 +1612,72 @@
     {
       "time": 1797892200,
       "open": 3617.77,
-      "high": 3618.04,
+      "high": 3618.86,
       "low": 3617.68,
-      "close": 3617.97
+      "close": 3618.73
+    },
+    {
+      "time": 1797894000,
+      "open": 3618.52,
+      "high": 3630.03,
+      "low": 3618.43,
+      "close": 3627.66
+    },
+    {
+      "time": 1797895800,
+      "open": 3628.38,
+      "high": 3628.73,
+      "low": 3621.03,
+      "close": 3625.11
+    },
+    {
+      "time": 1797897600,
+      "open": 3625.33,
+      "high": 3627.81,
+      "low": 3621.22,
+      "close": 3623.22
+    },
+    {
+      "time": 1797899400,
+      "open": 3623.31,
+      "high": 3624.2,
+      "low": 3613.63,
+      "close": 3615.33
+    },
+    {
+      "time": 1797901200,
+      "open": 3615.3,
+      "high": 3615.42,
+      "low": 3604.51,
+      "close": 3607.77
+    },
+    {
+      "time": 1797903000,
+      "open": 3607.45,
+      "high": 3619.52,
+      "low": 3606.2,
+      "close": 3613.46
+    },
+    {
+      "time": 1797904800,
+      "open": 3613.11,
+      "high": 3617.95,
+      "low": 3611.34,
+      "close": 3617.27
+    },
+    {
+      "time": 1797906600,
+      "open": 3617.36,
+      "high": 3619.25,
+      "low": 3609.46,
+      "close": 3610.48
+    },
+    {
+      "time": 1797908400,
+      "open": 3610.1,
+      "high": 3627.64,
+      "low": 3609.17,
+      "close": 3623.03
     }
   ],
   "drivers": [
@@ -1685,8 +1685,8 @@
       "key": "rates",
       "label": "Rates",
       "symbol": "IEF",
-      "value": 90.95,
-      "changePct": 0.24,
+      "value": 90.72,
+      "changePct": 0.25,
       "dir": "up",
       "proxy": "IEF inv",
       "showValue": false
@@ -1695,9 +1695,9 @@
       "key": "dollar",
       "label": "Dollar",
       "symbol": "UUP",
-      "value": 30.49,
-      "changePct": 0.49,
-      "dir": "up",
+      "value": 29.69,
+      "changePct": -2.62,
+      "dir": "down",
       "proxy": "UUP",
       "showValue": false
     },
@@ -1705,12 +1705,12 @@
       "key": "oil",
       "label": "Oil",
       "symbol": "USO",
-      "value": 136.62,
-      "changePct": 0.44,
+      "value": 137.94,
+      "changePct": 0.97,
       "dir": "up",
       "proxy": "USO",
       "showValue": false
     }
   ],
-  "driversUpdated": "2026-12-21T00:31:50Z"
+  "driversUpdated": "2026-12-22T03:30:29Z"
 }
