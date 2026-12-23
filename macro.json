@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T01:00:34Z",
+  "updated": "2026-12-23T06:57:09Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": -0.0565,
+    "dxy_change_pct": 0.1517,
     "y10": 5.011,
-    "y10_delta_bps": 0.1,
+    "y10_delta_bps": 3.2,
     "y2": 4.86,
     "y2_delta_bps": null,
     "real": 2.87,
@@ -12,7 +12,7 @@
     "breakeven": 2.15,
     "be_delta_bps": 1.0,
     "tip_ief_change_pct": 0.1709,
-    "proxy_change": 2.9168
+    "proxy_change": -0.9248
   },
   "verdict": {
     "dxyPressure": "Neutral",
@@ -26,8 +26,8 @@
     "realProxyDirection": -1,
     "realProxyText": "REAL DOWN",
     "realProxyConfirmation": "REAL DIVERGES",
-    "inflationProxyRead": "Inflation Up",
-    "inflationState": "INFL UP CONFIRMED",
+    "inflationProxyRead": "Neutral",
+    "inflationState": "BE UP / PROXY FLAT",
     "r13": "REAL-LED",
     "score": 0,
     "bias": "Mixed",
@@ -55,7 +55,7 @@
       106.05,
       106.29,
       106.16,
-      106.1
+      106.321
     ],
     "y10": [
       4.918,
@@ -77,8 +77,7 @@
       4.895,
       4.971,
       4.979,
-      5.01,
-      5.011
+      5.01
     ],
     "wti": [
       80.17,
@@ -101,7 +100,8 @@
       81.51,
       81.25,
       81.94,
-      84.33
+      84.34,
+      83.56
     ],
     "y2": [
       4.51,
