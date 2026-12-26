@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-26T19:30:54Z",
+  "updated": "2026-12-26T23:00:22Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": -0.2877,
+    "dxy_change_pct": -0.2313,
     "y10": 5.028,
     "y10_delta_bps": 0.0,
     "y2": 4.85,
@@ -12,7 +12,7 @@
     "breakeven": 2.16,
     "be_delta_bps": 1.0,
     "tip_ief_change_pct": -0.0931,
-    "proxy_change": -0.4429
+    "proxy_change": -0.8119
   },
   "verdict": {
     "dxyPressure": "Bullish",
