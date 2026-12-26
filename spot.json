@@ -1,8 +1,8 @@
 {
-  "spot": 3639.68,
+  "spot": 3639.7,
   "changePct": 0.0,
   "marketOpen": true,
-  "updated": "2026-12-26T00:14:33Z",
+  "updated": "2026-12-26T06:04:38Z",
   "source": "XAU/USD",
   "contract": "Gold spot",
   "candles": [
@@ -1686,7 +1686,7 @@
       "label": "Rates",
       "symbol": "IEF",
       "value": 90.73,
-      "changePct": 0.03,
+      "changePct": 0.02,
       "dir": "up",
       "proxy": "IEF inv",
       "showValue": false
@@ -1695,9 +1695,9 @@
       "key": "dollar",
       "label": "Dollar",
       "symbol": "UUP",
-      "value": 29.75,
-      "changePct": 0.22,
-      "dir": "up",
+      "value": 29.68,
+      "changePct": -0.24,
+      "dir": "down",
       "proxy": "UUP",
       "showValue": false
     },
@@ -1705,12 +1705,12 @@
       "key": "oil",
       "label": "Oil",
       "symbol": "USO",
-      "value": 137.46,
-      "changePct": -3.6,
+      "value": 136.02,
+      "changePct": -1.05,
       "dir": "down",
       "proxy": "USO",
       "showValue": false
     }
   ],
-  "driversUpdated": "2026-12-23T21:34:50Z"
+  "driversUpdated": "2026-12-26T06:04:38Z"
 }
