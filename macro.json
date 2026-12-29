@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-29T16:40:13Z",
+  "updated": "2026-12-29T22:24:44Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": 0.2622,
-    "y10": 5.06,
-    "y10_delta_bps": 2.4,
+    "dxy_change_pct": 0.359,
+    "y10": 5.064,
+    "y10_delta_bps": 2.8,
     "y2": 4.85,
     "y2_delta_bps": null,
     "real": 2.87,
-    "real_delta_bps": 1.0,
+    "real_delta_bps": 0.0,
     "breakeven": 2.17,
     "be_delta_bps": 0.0,
-    "tip_ief_change_pct": 0.1072,
-    "proxy_change": -0.5633
+    "tip_ief_change_pct": 0.0877,
+    "proxy_change": -1.427
   },
   "verdict": {
     "dxyPressure": "Bearish",
@@ -20,15 +20,15 @@
     "rateComplexPressure": "Neutral",
     "nominalRegime": "> 4.60",
     "nearestNominalLevel": 4.6,
-    "distanceToNominalBps": 46.0,
-    "realRead": "Gold Headwind",
+    "distanceToNominalBps": 46.4,
+    "realRead": "Flat",
     "breakevenRead": "Flat",
     "realProxyDirection": -1,
     "realProxyText": "REAL DOWN",
     "realProxyConfirmation": "REAL DIVERGES",
-    "inflationProxyRead": "Neutral",
-    "inflationState": "NEUTRAL",
-    "r13": "REAL-LED",
+    "inflationProxyRead": "Inflation Down",
+    "inflationState": "LIVE PROXY DOWN",
+    "r13": "MIXED",
     "score": -3,
     "bias": "Moderate Bearish Gold",
     "tone": "bear"
@@ -55,7 +55,7 @@
       106.37,
       106.06,
       106.4,
-      106.679
+      106.782
     ],
     "y10": [
       4.923,
@@ -78,7 +78,7 @@
       5.028,
       5.028,
       5.036,
-      5.06
+      5.064
     ],
     "wti": [
       82.4,
@@ -101,10 +101,9 @@
       81.29,
       80.93,
       79.89,
-      79.44
+      78.75
     ],
     "y2": [
-      4.86,
       4.88,
       4.83,
       4.8,
@@ -133,10 +132,10 @@
       4.86,
       4.85,
       4.86,
+      4.85,
       4.85
     ],
     "real": [
-      2.86,
       2.91,
       2.92,
       2.89,
@@ -165,10 +164,10 @@
       2.87,
       2.86,
       2.86,
+      2.87,
       2.87
     ],
     "breakeven": [
-      2.24,
       2.2,
       2.21,
       2.19,
@@ -197,7 +196,8 @@
       2.16,
       2.17,
       2.17,
-      2.17
+      2.17,
+      2.18
     ]
   },
   "provenance": {
@@ -215,20 +215,20 @@
       "source": "FRED DGS2 level + 2YY=F delta",
       "live": true,
       "showValue": true,
-      "levelAsOf": "2026-12-24",
+      "levelAsOf": "2026-12-28",
       "note": "level is EOD cash, change is the yield future"
     },
     "real": {
       "source": "FRED DFII10",
       "live": false,
       "showValue": true,
-      "asOf": "2026-12-24"
+      "asOf": "2026-12-28"
     },
     "breakeven": {
       "source": "FRED T10YIE",
       "live": false,
       "showValue": true,
-      "asOf": "2026-12-24"
+      "asOf": "2026-12-28"
     },
     "realProxy": {
       "source": "Yahoo TIP/IEF",
@@ -243,8 +243,8 @@
     }
   },
   "window": {
-    "asOf": "2026-12-24",
-    "prior": "2026-12-23",
-    "decompositionDriftBps": -0.0
+    "asOf": "2026-12-28",
+    "prior": "2026-12-24",
+    "decompositionDriftBps": 0.0
   }
 }
