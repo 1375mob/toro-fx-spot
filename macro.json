@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-29T08:16:02Z",
+  "updated": "2026-12-29T16:40:13Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": 0.0818,
-    "y10": 5.036,
-    "y10_delta_bps": 0.8,
+    "dxy_change_pct": 0.2622,
+    "y10": 5.06,
+    "y10_delta_bps": 2.4,
     "y2": 4.85,
     "y2_delta_bps": null,
     "real": 2.87,
     "real_delta_bps": 1.0,
     "breakeven": 2.17,
     "be_delta_bps": 0.0,
-    "tip_ief_change_pct": 0.0783,
-    "proxy_change": 0.7135
+    "tip_ief_change_pct": 0.1072,
+    "proxy_change": -0.5633
   },
   "verdict": {
-    "dxyPressure": "Neutral",
+    "dxyPressure": "Bearish",
     "y2Pressure": "N/A",
     "rateComplexPressure": "Neutral",
     "nominalRegime": "> 4.60",
     "nearestNominalLevel": 4.6,
-    "distanceToNominalBps": 43.6,
+    "distanceToNominalBps": 46.0,
     "realRead": "Gold Headwind",
     "breakevenRead": "Flat",
     "realProxyDirection": -1,
@@ -29,9 +29,9 @@
     "inflationProxyRead": "Neutral",
     "inflationState": "NEUTRAL",
     "r13": "REAL-LED",
-    "score": 0,
-    "bias": "Mixed",
-    "tone": "flat"
+    "score": -3,
+    "bias": "Moderate Bearish Gold",
+    "tone": "bear"
   },
   "spark": {
     "dxy": [
@@ -55,7 +55,7 @@
       106.37,
       106.06,
       106.4,
-      106.487
+      106.679
     ],
     "y10": [
       4.923,
@@ -77,7 +77,8 @@
       5.011,
       5.028,
       5.028,
-      5.036
+      5.036,
+      5.06
     ],
     "wti": [
       82.4,
@@ -100,7 +101,7 @@
       81.29,
       80.93,
       79.89,
-      80.46
+      79.44
     ],
     "y2": [
       4.86,
