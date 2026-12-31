@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-31T11:21:42Z",
+  "updated": "2026-12-31T18:54:51Z",
   "eventDay": false,
   "readings": {
-    "dxy_change_pct": 0.0364,
-    "y10": 5.056,
-    "y10_delta_bps": -0.8,
+    "dxy_change_pct": 0.3953,
+    "y10": 5.206,
+    "y10_delta_bps": 15.0,
     "y2": 4.85,
     "y2_delta_bps": null,
     "real": 2.89,
     "real_delta_bps": 2.0,
     "breakeven": 2.18,
     "be_delta_bps": 1.0,
-    "tip_ief_change_pct": -0.1004,
-    "proxy_change": 6.1551
+    "tip_ief_change_pct": 0.3508,
+    "proxy_change": 5.5003
   },
   "verdict": {
-    "dxyPressure": "Neutral",
+    "dxyPressure": "Bearish",
     "y2Pressure": "N/A",
-    "rateComplexPressure": "Neutral",
+    "rateComplexPressure": "Bearish",
     "nominalRegime": "> 4.60",
     "nearestNominalLevel": 4.6,
-    "distanceToNominalBps": 45.6,
+    "distanceToNominalBps": 60.6,
     "realRead": "Gold Headwind",
     "breakevenRead": "Inflation Up",
-    "realProxyDirection": 1,
-    "realProxyText": "REAL UP",
+    "realProxyDirection": -1,
+    "realProxyText": "REAL DOWN",
     "realProxyConfirmation": "REAL DIVERGES",
     "inflationProxyRead": "Inflation Up",
     "inflationState": "INFL UP CONFIRMED",
     "r13": "REAL-LED",
-    "score": 0,
-    "bias": "Mixed",
-    "tone": "flat"
+    "score": -6,
+    "bias": "Strong Bearish Gold",
+    "tone": "bear"
   },
   "spark": {
     "dxy": [
@@ -57,7 +57,7 @@
       106.4,
       106.81,
       107.0,
-      107.039
+      107.423
     ],
     "y10": [
       4.923,
@@ -81,7 +81,8 @@
       5.028,
       5.036,
       5.064,
-      5.056
+      5.056,
+      5.206
     ],
     "wti": [
       82.4,
@@ -106,7 +107,7 @@
       79.89,
       78.93,
       76.36,
-      81.06
+      80.56
     ],
     "y2": [
       4.83,
