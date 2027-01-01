@@ -1,81 +1,11 @@
 {
-  "spot": 3577.53,
-  "changePct": 0.02,
+  "spot": 3575.97,
+  "changePct": -0.02,
   "marketOpen": true,
-  "updated": "2026-12-31T21:58:31Z",
+  "updated": "2027-01-01T02:33:27Z",
   "source": "XAU/USD",
   "contract": "Gold spot",
   "candles": [
-    {
-      "time": 1798149600,
-      "open": 3636.96,
-      "high": 3637.57,
-      "low": 3635.04,
-      "close": 3636.96
-    },
-    {
-      "time": 1798151400,
-      "open": 3636.91,
-      "high": 3637.07,
-      "low": 3636.58,
-      "close": 3636.88
-    },
-    {
-      "time": 1798153200,
-      "open": 3636.85,
-      "high": 3638.0,
-      "low": 3635.25,
-      "close": 3636.99
-    },
-    {
-      "time": 1798155000,
-      "open": 3636.94,
-      "high": 3637.57,
-      "low": 3636.57,
-      "close": 3636.79
-    },
-    {
-      "time": 1798156800,
-      "open": 3636.81,
-      "high": 3639.78,
-      "low": 3636.65,
-      "close": 3639.68
-    },
-    {
-      "time": 1798158600,
-      "open": 3639.63,
-      "high": 3640.15,
-      "low": 3639.14,
-      "close": 3639.59
-    },
-    {
-      "time": 1798160400,
-      "open": 3639.68,
-      "high": 3639.94,
-      "low": 3639.48,
-      "close": 3639.78
-    },
-    {
-      "time": 1798162200,
-      "open": 3639.69,
-      "high": 3639.94,
-      "low": 3639.41,
-      "close": 3639.74
-    },
-    {
-      "time": 1798164000,
-      "open": 3639.75,
-      "high": 3639.95,
-      "low": 3639.41,
-      "close": 3639.79
-    },
-    {
-      "time": 1798165800,
-      "open": 3639.72,
-      "high": 3639.95,
-      "low": 3639.54,
-      "close": 3639.7
-    },
     {
       "time": 1798167600,
       "open": 3639.7,
@@ -1677,7 +1607,77 @@
       "open": 3575.71,
       "high": 3580.38,
       "low": 3574.83,
-      "close": 3577.53
+      "close": 3576.74
+    },
+    {
+      "time": 1798754400,
+      "open": 3576.85,
+      "high": 3576.85,
+      "low": 3575.84,
+      "close": 3575.97
+    },
+    {
+      "time": 1798756200,
+      "open": 3575.89,
+      "high": 3577.95,
+      "low": 3574.8,
+      "close": 3575.86
+    },
+    {
+      "time": 1798758000,
+      "open": 3575.89,
+      "high": 3576.06,
+      "low": 3575.83,
+      "close": 3575.98
+    },
+    {
+      "time": 1798759800,
+      "open": 3575.9,
+      "high": 3576.06,
+      "low": 3575.82,
+      "close": 3575.87
+    },
+    {
+      "time": 1798761600,
+      "open": 3575.9,
+      "high": 3576.06,
+      "low": 3575.84,
+      "close": 3575.97
+    },
+    {
+      "time": 1798763400,
+      "open": 3575.89,
+      "high": 3576.05,
+      "low": 3575.84,
+      "close": 3575.87
+    },
+    {
+      "time": 1798765200,
+      "open": 3575.89,
+      "high": 3576.06,
+      "low": 3575.84,
+      "close": 3575.96
+    },
+    {
+      "time": 1798767000,
+      "open": 3575.89,
+      "high": 3576.05,
+      "low": 3575.84,
+      "close": 3575.88
+    },
+    {
+      "time": 1798768800,
+      "open": 3575.89,
+      "high": 3576.06,
+      "low": 3575.84,
+      "close": 3575.95
+    },
+    {
+      "time": 1798770600,
+      "open": 3575.89,
+      "high": 3576.01,
+      "low": 3575.86,
+      "close": 3575.97
     }
   ],
   "drivers": [
@@ -1685,8 +1685,8 @@
       "key": "rates",
       "label": "Rates",
       "symbol": "IEF",
-      "value": 90.73,
-      "changePct": 0.02,
+      "value": 89.65,
+      "changePct": 0.98,
       "dir": "up",
       "proxy": "IEF inv",
       "showValue": false
@@ -1695,9 +1695,9 @@
       "key": "dollar",
       "label": "Dollar",
       "symbol": "UUP",
-      "value": 29.68,
-      "changePct": -0.24,
-      "dir": "down",
+      "value": 30.12,
+      "changePct": 0.53,
+      "dir": "up",
       "proxy": "UUP",
       "showValue": false
     },
@@ -1705,12 +1705,12 @@
       "key": "oil",
       "label": "Oil",
       "symbol": "USO",
-      "value": 136.02,
-      "changePct": -1.05,
-      "dir": "down",
+      "value": 136.22,
+      "changePct": 4.54,
+      "dir": "up",
       "proxy": "USO",
       "showValue": false
     }
   ],
-  "driversUpdated": "2026-12-28T10:03:55Z"
+  "driversUpdated": "2027-01-01T02:33:27Z"
 }
